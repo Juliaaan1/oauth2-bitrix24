@@ -19,6 +19,7 @@
     "authentication"
   ],
   "require": {
+    "php": "^8.3",
     "league/oauth2-client": "^2.9"
   },
   "require-dev": {
